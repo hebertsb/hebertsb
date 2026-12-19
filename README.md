@@ -21,7 +21,7 @@
 
 ## 👨‍💻 Sobre Mí
 
-Soy estudiante de último semestre de Ingeniería Informática y Docente Técnico. Me apasiona crear software moderno y la infraestructura física sobre la que corre. Diseño e instalo redes estructuradas, fibra óptica e infraestructura de telecomunicaciones, y al mismo tiempo desarrollo las aplicaciones Full Stack que corren sobre ellas.
+Soy Egresado de la Carrera de Ingeniería Informática y Docente Técnico. Me apasiona crear software moderno y la infraestructura física sobre la que corre. Diseño e instalo redes estructuradas, fibra óptica e infraestructura de telecomunicaciones, y al mismo tiempo desarrollo las aplicaciones Full Stack que corren sobre ellas.
 
 ---
 
